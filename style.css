@@ -1,0 +1,127 @@
+/* Hero */
+.hero {
+  background: url("./images/food4.jpg") no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 50%;          /* vertical position */
+  right: 8%;         /* move into the right side blank space */
+  transform: translateY(-50%); 
+  background: rgba(0,0,0,0.5);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center; /* align text to right */
+  max-width: 450px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+
+/* Chef Card */
+.chef-card {
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease-in-out;
+  max-width: 250px;   /* smaller size */
+  margin: auto;
+}
+
+.chef-card:hover {
+  transform: translateY(-6px);
+}
+
+.chef-img {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.chef-img img {
+  width: 100%;
+  height: 200px; /* smaller */
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.5s ease;
+}
+
+.chef-img:hover img {
+  transform: scale(1.15); /* smooth zoom */
+}
+
+/* Overlay for chef name */
+.chef-img .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.4s ease-in-out;
+  border-radius: 10px;
+}
+
+.chef-img:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.chef-img .overlay h5 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #fff;
+  animation: fadeInUp 0.5s ease;
+}
+
+/* speciality text below */
+.speciality {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Festival Images */
+.festival-img {
+  height: 350px;         /* fixed height */
+  width: 100%;           /* full column */
+  object-fit: contain;   /* full image without cut */
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer .social-icons i:hover {
+  color: #f4c542;
+  transition: 0.3s;
+}
